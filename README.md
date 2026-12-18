@@ -66,6 +66,4 @@ Learning code through building games!
 
 ## ✍️ Where I think out loud
 
-- 🌐 [dontsaybojio.com](https://dontsaybojio.com)
 - 📝 [Substack](https://delacrixmorgan.substack.com/)
-- 📖 [Medium: Bugless](https://medium.com/bugless)
