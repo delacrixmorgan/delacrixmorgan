@@ -5,7 +5,7 @@
 ```kotlin
 val morgan = Developer(
     role = "Expert Android Developer @ Peaks",
-    basedIn = "Netherlands 🇳🇱 (by way of Malaysia 🇲🇾)",
+    basedIn = "Netherlands 🇳🇱",
     androidSince = "Oreo 🍪",          // I've seen things. Fragments things.
     firstLaptop = "HP Compaq Presario CQ56", // It survived me. Barely.
     motto = "#MakeGoodThings",
