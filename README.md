@@ -23,6 +23,10 @@ One codebase, two app stores, zero excuses.
 | 🍺 [King's Cup](https://github.com/delacrixmorgan/kingscup-kmp) | The classic card drinking game, on Android and iOS | Beverages not included. |
 | 💹 [Squark](https://github.com/delacrixmorgan/squark-kmp) | Zero clutter currency converter | For when you need to know if that €4 coffee is worth crying over in ringgit. |
 | 🕑 [Twilight](https://github.com/delacrixmorgan/twilight-kmp) | Timezone tracker | So you stop calling your mum at 3 AM. |
+| 🚅 [Reisje](https://github.com/delacrixmorgan/reisje-kmp) | Dutch trains departure widget | You wouldn't have to keep checking for the last train again. |
+
+
+https://play.google.com/store/apps/details?id=com.dontsaybojio.com.reisje.android
 
 ## 🧩 Libraries
 
