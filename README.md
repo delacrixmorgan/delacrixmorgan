@@ -30,13 +30,6 @@ val morgan = Developer(
 - 🏀 [**RubberTextView**](https://github.com/delacrixmorgan/rubbertextview-kmp): an elastic TextView. Stretch it. It bounces back. Be like RubberTextView.
 - 🏗️ [**Scaffolds**](https://github.com/delacrixmorgan/scaffolds-kmp): collapsible Material 3 scaffolds for Compose Multiplatform.
 - 🌳 [**Spindler**](https://github.com/delacrixmorgan/spindler): a GEDCOM parser for KMP. Your family tree, but type safe.
-- 🧱 [**template-kmp-lib**](https://github.com/delacrixmorgan/template-kmp-lib): the KMP library + sample template I kept rebuilding, so I stopped.
-
-## 🛠️ Dev Tools
-
-- 🐟 [**Mako**](https://github.com/delacrixmorgan/mako-intellij): Android drawable importer for Android Studio. Drag, drop, done. Your designer's 47 PNG exports have met their match.
-- ⚡ [**Allonsy**](https://github.com/delacrixmorgan/allonsy-python): exports strings from Google Sheets to Android and iOS. Translators edit a spreadsheet, developers stop copy pasting. Everyone wins. Allons-y!
-- 🇨🇳 [**Hanzi Extractor**](https://github.com/delacrixmorgan/hanziextractor-python): pulls Chinese characters out of text. Surprisingly useful. Surprisingly niche.
 
 ## 🌐 Web Projects
 
@@ -47,6 +40,13 @@ val morgan = Developer(
 - 📦 [**Archive**](https://github.com/delacrixmorgan/archive-www): build your own searchable archive from Markdown, powered by Astro.
 - 🦖 [**Into the Jaws of Doom**](https://github.com/delacrixmorgan/goosebumps-www): a fan-made interactive adventure book. Choose wisely. Or don't, that's more fun.
 - 🎨 [**BoringYouTube**](https://github.com/delacrixmorgan/BoringYouTube): a browser extension that turns YouTube thumbnails greyscale. Clickbait hates this one weird trick.
+
+
+## 🛠️ Dev Tools
+
+- 🐟 [**Mako**](https://github.com/delacrixmorgan/mako-intellij): Android drawable importer for Android Studio. Drag, drop, done. Your designer's 47 PNG exports have met their match.
+- ⚡ [**Allonsy**](https://github.com/delacrixmorgan/allonsy-python): exports strings from Google Sheets to Android and iOS. Translators edit a spreadsheet, developers stop copy pasting. Everyone wins. Allons-y!
+- 🇨🇳 [**Hanzi Extractor**](https://github.com/delacrixmorgan/hanziextractor-python): pulls Chinese characters out of text. Surprisingly useful. Surprisingly niche.
 
 ## 🇲🇾 Civic Tech, lah
 
