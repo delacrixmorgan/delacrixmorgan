@@ -16,8 +16,6 @@ val morgan = Developer(
 
 ## 📱 Apps that live in your pocket (Kotlin Multiplatform)
 
-One codebase, two app stores, zero excuses.
-
 | App | What it does | The honest pitch |
 |---|---|---|
 | 🍺 [King's Cup](https://github.com/delacrixmorgan/kingscup-kmp) | The classic card drinking game, on Android and iOS | Beverages not included. |
