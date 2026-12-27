@@ -57,7 +57,7 @@ https://play.google.com/store/apps/details?id=com.dontsaybojio.com.reisje.androi
 
 Because democracy also needs good UX.
 
-- 🏛️ [**Whoadunit**](https://github.com/delacrixmorgan/whoadunit.github.io): a directory of Malaysia's ADUNs and MPs. Know who represents you (and who to email). Rebuilt in [Vue](https://github.com/delacrixmorgan/whoadunit-vue) and [Nuxt](https://github.com/delacrixmorgan/whoadunit-archived) before it found its final form.
+- 🏛️ [**Whoadunit**](https://github.com/delacrixmorgan/whoadunit.github.io): a directory of Malaysia's ADUNs and MPs. Know who represents you (and who to email).
 
 ## 🎲 Kotlin Playground
 
