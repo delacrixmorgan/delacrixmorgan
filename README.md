@@ -7,7 +7,7 @@ val morgan = Developer(
     role = "Expert Android Developer @ Peaks",
     basedIn = "Netherlands 🇳🇱",
     androidSince = "Oreo 🍪",          // I've seen things. Fragments things.
-    firstLaptop = "HP Compaq Presario CQ56", // It survived me. Barely.
+    firstLaptop = "HP Compaq Presario CQ56", // Combat buddy through the darkest of times.
     motto = "#MakeGoodThings",
 )
 ```
