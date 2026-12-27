@@ -23,9 +23,6 @@ val morgan = Developer(
 | 🕑 [Twilight](https://github.com/delacrixmorgan/twilight-kmp) | Timezone tracker | So you stop calling your mum at 3 AM. |
 | 🚅 [Reisje](https://github.com/delacrixmorgan/reisje-kmp) | Dutch trains departure widget | You wouldn't have to keep checking for the last train again. |
 
-
-https://play.google.com/store/apps/details?id=com.dontsaybojio.com.reisje.android
-
 ## 🧩 Libraries
 
 - 🎰 [**Rolling Numbers**](https://github.com/delacrixmorgan/rollingnumbers): odometer scrolling text. Make your bank balance roll like a slot machine (results not guaranteed).
